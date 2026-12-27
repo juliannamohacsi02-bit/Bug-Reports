@@ -11,13 +11,13 @@ Hungarian
 - OS: Windows 11<br>
 - Environment: Production<br>
 **Precondition:** A vizsgált termékkategóriában vagy keresési találatban legyen több mint 24 elem.<br>
-**Steps to reproduce:**<br>
-1. Lépjen a mediamarkt.hu weboldalra.<br>
-2. Keressen rá bármilyen általános termékkategóriára (pl. billentyűzet, egér).<br>
-3. Görgessen lejjebb a találati listán, hogy elérje a lista alját.<br>
-4. Nyomja meg „A következő 12 termék megjelenítése” gombot.<br>
-5. Ellenőrizze a megjelenített termékek számát.<br>
-6. Frissítse az oldalt, majd kattintson újra a gombra.<br>
+**Steps to reproduce:**
+  1. Lépjen a mediamarkt.hu weboldalra.<br>
+  2. Keressen rá bármilyen általános termékkategóriára (pl. billentyűzet, egér).<br>
+  3. Görgessen lejjebb a találati listán, hogy elérje a lista alját.<br>
+  4. Nyomja meg „A következő 12 termék megjelenítése” gombot.<br>
+  5. Ellenőrizze a megjelenített termékek számát.<br>
+  6. Frissítse az oldalt, majd kattintson újra a gombra.<br>
 **Expected result:** „A következő 12 termék megjelenítése” gomb megnyomását követően az oldal megjeleníti a további elérhető termékeket.<br>
 **Actual result:** „A következő 12 termék megjelenítése” gomb megnyomását követően a megjelenített termékek száma nem változik. Ha az oldalt frissítjük, megjeleníti a 12 terméket, de az ismételt gombnyomásra megint nem változik semmi, csak további frissítéskor.<br>
 **Severity:** Medium<br>
