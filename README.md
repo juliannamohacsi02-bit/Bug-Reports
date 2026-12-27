@@ -63,7 +63,7 @@ Environment:
 • Browser: Google Chrome (v154.0)  
 • OS: Windows 11  
 • Environment: Staging  
-Precondition: Létezik legalább egy létrehozott lejátszási lista a fiókon. 
+Precondition: Létezik legalább egy létrehozott lejátszási lista a fiókon.  
 Steps to reproduce:  
 1. Jelentkezzen be egy érvényes felhasználói fiókkal.
 2. Nyisson meg egy tetszőleges videót.
