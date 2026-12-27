@@ -18,6 +18,7 @@ Steps to reproduce:
   2. Indítsa el a rendellési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, email cím, lakcím, fizetési adatok)
   3. Kattintson kétszer egymás után a „Rendelés leadása” gombra.
   4. Nézze meg az adatbázisban, hogy a rendszer ugyan azt a rendelést kétszer rögzítette.  
+
 Expected result: Egy rendelést a rendszer csak egyszer rögzít töbszöri kattintás esetén is.  
 Actual result: A rendszer ugyan azt a rendelést kétszer rögzítette.  
 Severity: High  
@@ -39,6 +40,7 @@ Steps to reproduce:
 2. Nyisson meg egy tetszőleges videót.
 3. Próbálja meg a videó alatt található mentés gombbal egy lejátszási listába menteni a videót.
 4. Figyelje meg hogy bármilyen lejátszási lista választása után a videó nem kerül bele a lejátszási listába.
+
 Expected result: A mentés gombra nyomva a videó egy lejátszási listába kerül mentésre.
 Actual result: A mentés gombra nyomva a videó nem kerül bele semmilyen lejátszási listába. Nincs hibaüzenet.
 Severity: Medium
@@ -64,6 +66,7 @@ Steps to reproduce:
 4.	Nyomj rá a foglalás gombra egyszerre.  
 5.	Ellenőrizd az oldal visszajelzését és a visszaigazoló emailt.   
 6.	Figyeld meg az adminisztrációs felületen mindkettő foglalás státuszát.  
+
 Expected result: Csak az egyik felhasználó foglalását fogadja el a rendszer.  
 Actual result: A rendszer mindkét foglalást visszaigazoltnak mutatja.  
 Severity: High  
