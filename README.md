@@ -26,8 +26,9 @@ Hungarian
 **Priority:** Medium<br>
 **Notes:**<br>
 Valószínűleg a háttérben az oldal úgy érzékeli, hogy alapértelmezés szerint 12 terméket kellene megjelenítenie, de valójában csak 3 látható (kivéve az oldal frissítése után, amikor helyesen betölti a következő adagot).<br>
-
-
+ <br>
+ <br>
+ <br>
 
 **HIPOTETIKUS HIBAJEGYEK:**
 
@@ -40,7 +41,7 @@ Environment:
   • Browser: Google Chrome (v154.0)   
   • OS: Windows 11  
   • Environment: Staging  
-Precondition: Elérhető legalább egy készleten lévő termék 
+Precondition: Elérhető legalább egy készleten lévő termék  
 Steps to reproduce:  
   1. Legalább egy terméket helyezzen a kosárba.
   2. Indítsa el a rendelési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, e-mail cím, lakcím, fizetési adatok)
