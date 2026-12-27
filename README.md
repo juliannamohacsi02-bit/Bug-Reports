@@ -14,9 +14,9 @@ Environment:
   • Environment: Staging  
 Precondition: Legalább egy termék a kosárban van és a rendeléshez minden adat ki van helyesen töltve.  
 Steps to reproduce:  
-  1.Legalább egy terméket helyezzen a kosárba.  
-  2.Indítsa el a rendellési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, email cím, lakcím, fizetési adatok)  
-  3. Kattintson kétszer egymás után a „Rendelés leadása” gombra.  
+  1. Legalább egy terméket helyezzen a kosárba.
+  2. Indítsa el a rendellési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, email cím, lakcím, fizetési adatok)
+  3. Kattintson kétszer egymás után a „Rendelés leadása” gombra.
   4. Nézze meg az adatbázisban, hogy a rendszer ugyan azt a rendelést kétszer rögzítette.  
 Expected result: Egy rendelést a rendszer csak egyszer rögzít töbszöri kattintás esetén is.  
 Actual result: A rendszer ugyan azt a rendelést kétszer rögzítette.  
