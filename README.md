@@ -18,6 +18,7 @@ Hungarian
   4. Nyomja meg „A következő 12 termék megjelenítése” gombot.<br>
   5. Ellenőrizze a megjelenített termékek számát.<br>
   6. Frissítse az oldalt, majd kattintson újra a gombra.<br>
+
 **Expected result:** „A következő 12 termék megjelenítése” gomb megnyomását követően az oldal megjeleníti a további elérhető termékeket.<br>
 **Actual result:** „A következő 12 termék megjelenítése” gomb megnyomását követően a megjelenített termékek száma nem változik. Ha az oldalt frissítjük, megjeleníti a 12 terméket, de az ismételt gombnyomásra megint nem változik semmi, csak további frissítéskor.<br>
 **Severity:** Medium<br>
