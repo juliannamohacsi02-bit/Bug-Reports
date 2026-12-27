@@ -25,7 +25,7 @@ Severity: High
 Priority: Medium
 
 
-**1.Hibajegy:**
+**2.Hibajegy:**
 
 Bug ID: BUG-001  
 Title: A video mentés gombra kattintva a videó nem kerül lejátszási listába.  
@@ -41,13 +41,13 @@ Steps to reproduce:
 3. Próbálja meg a videó alatt található mentés gombbal egy lejátszási listába menteni a videót.
 4. Figyelje meg hogy bármilyen lejátszási lista választása után a videó nem kerül bele a lejátszási listába.
 
-Expected result: A mentés gombra nyomva a videó egy lejátszási listába kerül mentésre.
-Actual result: A mentés gombra nyomva a videó nem kerül bele semmilyen lejátszási listába. Nincs hibaüzenet.
-Severity: Medium
+Expected result: A mentés gombra nyomva a videó egy lejátszási listába kerül mentésre.  
+Actual result: A mentés gombra nyomva a videó nem kerül bele semmilyen lejátszási listába. Nincs hibaüzenet.  
+Severity: Medium  
 Priority: Low
 
 
-**1.Hibajegy:**
+**3.Hibajegy:**
 
 Bug ID: BUG-0041  
 Title: Két különböző felhasználó ugyanarra az időpontra tud foglalást létrehozni.  
