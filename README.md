@@ -10,6 +10,7 @@ Hungarian
 - Browser: Google Chrome<br>
 - OS: Windows 11<br>
 - Environment: Production<br>
+
 **Precondition:** A vizsgált termékkategóriában vagy keresési találatban legyen több mint 24 elem.<br>
 **Steps to reproduce:**
   1. Lépjen a mediamarkt.hu weboldalra.<br>
