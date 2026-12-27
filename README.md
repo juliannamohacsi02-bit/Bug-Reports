@@ -7,7 +7,7 @@ Hungarian
 **Title:** „A következő 12 termék megjelenítése” gomb nem működik a www.mediamarkt.hu oldalon<br>
 **Environment:**<br>
 - Application: Website<br>
-- Browser: Google Chrome<br>
+- Browser: Google Chrome (v159.0)<br>
 - OS: Windows 11<br>
 - Environment: Production<br>
 
@@ -37,37 +37,37 @@ Bug ID: BUG-022
 Title: Kétszeri kattintás két külön rendelést hoz létre  
 Environment:  
   • Application: Website  
-  • Browser: Google Chrome  
+  • Browser: Google Chrome (v154.0)   
   • OS: Windows 11  
   • Environment: Staging  
-Precondition: Legalább egy termék a kosárban van és a rendeléshez minden adat ki van helyesen töltve.  
+Precondition: Elérhető legalább egy készleten lévő termék 
 Steps to reproduce:  
   1. Legalább egy terméket helyezzen a kosárba.
-  2. Indítsa el a rendellési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, email cím, lakcím, fizetési adatok)
-  3. Kattintson kétszer egymás után a „Rendelés leadása” gombra.
-  4. Nézze meg az adatbázisban, hogy a rendszer ugyan azt a rendelést kétszer rögzítette.  
+  2. Indítsa el a rendelési folyamatot és töltse ki a rendeléshez szükséges mezőket helyesen. (Név, e-mail cím, lakcím, fizetési adatok)
+  3. Kattintson kétszer gyorsan egymás után a „Rendelés leadása” gombra.
+  4. Ellenőrizze a rendeléseket az adatbázisban.  
 
-Expected result: Egy rendelést a rendszer csak egyszer rögzít töbszöri kattintás esetén is.  
-Actual result: A rendszer ugyan azt a rendelést kétszer rögzítette.  
+Expected result: Egy rendelést a rendszer csak egyszer rögzít többszöri kattintás esetén is.  
+Actual result: A rendszer ugyanazt a rendelést kétszer rögzítette.  
 Severity: High  
-Priority: Medium
+Priority: High
 
 
 **2.Hibajegy:**
 
 Bug ID: BUG-001  
-Title: A video mentés gombra kattintva a videó nem kerül lejátszási listába.  
+Title: A video Mentés gombra kattintva a videó nem kerül lejátszási listába.  
 Environment:   
 • Application: Website  
 • Browser: Google Chrome (v154.0)  
 • OS: Windows 11  
 • Environment: Staging  
-Precondition: A felhasználó be van jelentkezve, meg van nyitva egy videó  
+Precondition: Létezik legalább egy létrehozott lejátszási lista a fiókon. 
 Steps to reproduce:  
 1. Jelentkezzen be egy érvényes felhasználói fiókkal.
 2. Nyisson meg egy tetszőleges videót.
-3. Próbálja meg a videó alatt található mentés gombbal egy lejátszási listába menteni a videót.
-4. Figyelje meg hogy bármilyen lejátszási lista választása után a videó nem kerül bele a lejátszási listába.
+3. Kattintson a videó alatt található Mentés gombra és mentse egy tetszőleges lejátszási listába a videót.
+4. Ellenőrizze a lista tartalmát
 
 Expected result: A mentés gombra nyomva a videó egy lejátszási listába kerül mentésre.  
 Actual result: A mentés gombra nyomva a videó nem kerül bele semmilyen lejátszási listába. Nincs hibaüzenet.  
@@ -88,14 +88,14 @@ Precondition:
 Van egy szolgáltatás, amihez van egy szabad időpont.   
 Van két különböző felhasználó.   
 Steps to reproduce:  
-1.	Válaszd ki két különböző munkamenetű felhasználóval ugyanazt a szolgáltatást.  
-2.	Mindkettővel jelöld ugyan azt a szabad időpontot.  
-3.	Add meg adatokat mindkettővel. (legyenek különböző adatok 
-4.	Nyomj rá a foglalás gombra egyszerre.  
-5.	Ellenőrizd az oldal visszajelzését és a visszaigazoló emailt.   
-6.	Figyeld meg az adminisztrációs felületen mindkettő foglalás státuszát.  
+1.	Válassza ki két különböző munkamenetű felhasználóval ugyanazt a szolgáltatást.  
+2.	Mindkettővel jelölje ki ugyanazt a szabad időpontot.  
+3.	Adja meg az adatokat mindkettővel (legyenek különböző adatok). 
+4.	Nyomjon rá a foglalás gombra egyszerre.  
+5.	Ellenőrizze az oldal visszajelzését és a visszaigazoló e-mailt.   
+6.	Figyelje meg az adminisztrációs felületen mindkét foglalás státuszát.  
 
-Expected result: Csak az egyik felhasználó foglalását fogadja el a rendszer.  
+Expected result: Csak az egyik felhasználó foglalását fogadja el a rendszer, a másik felhasználó hibaüzenetet kap arról, hogy az időpont már foglalt.  
 Actual result: A rendszer mindkét foglalást visszaigazoltnak mutatja.  
 Severity: High  
 Priority: High
