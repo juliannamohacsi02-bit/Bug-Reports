@@ -27,6 +27,7 @@ Hungarian
 **Notes:**<br>
 Valószínűleg a háttérben az oldal úgy érzékeli, hogy alapértelmezés szerint 12 terméket kellene megjelenítenie, de valójában csak 3 látható (kivéve az oldal frissítése után, amikor helyesen betölti a következő adagot).<br>
  <br>
+ <img width="772" height="920" alt="image" src="https://github.com/user-attachments/assets/e0b43cee-d2e2-411d-8965-a62c92dec5cc" />
  <br>
  <br>
 
